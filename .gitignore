@@ -1,0 +1,4 @@
+.DS_Store
+slike/**/.log-*
+slike/**/*.png
+slike/generiranje.log

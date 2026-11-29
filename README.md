@@ -1,0 +1,57 @@
+# Isusovo djetinjstvo – animirana slikovnica za djecu
+
+Web slikovnica za djecu od 3 do 10 godina. Knjiga *Isusovo djetinjstvo – Jakovljevo evanđelje*
+(300 poglavlja) podijeljena je u **33 kratke priče** u 6 dijelova. Svaka priča ima animirane scene,
+čitanje naglas i kratki kviz.
+
+Sve 33 priče imaju tekst, scene i kviz (204 scene ukupno). Priča 3 ima i animirane SVG crteže.
+
+## Pokretanje na računalu
+
+```bash
+python3 -m http.server 8000
+```
+zatim otvorite http://localhost:8000
+
+## Objava na GitHubu (besplatno)
+
+1. Na github.com napravite novi **javni** repozitorij, npr. `isusovo-djetinjstvo`.
+2. Pošaljite ovu mapu u njega:
+   ```bash
+   git init && git add . && git commit -m "Prva verzija" && git branch -M main
+   git remote add origin https://github.com/KORISNIK/isusovo-djetinjstvo.git
+   git push -u origin main
+   ```
+3. Na GitHubu: **Settings → Pages → Source: GitHub Actions**.
+4. Nakon minute-dvije stranica je na `https://KORISNIK.github.io/isusovo-djetinjstvo/`.
+
+## Struktura
+
+| Datoteka | Što je |
+|---|---|
+| `js/price/popis.js` | popis svih 33 priča i karta |
+| `js/price/sve.js` | tekstovi, opisi slika i kvizovi svih priča |
+| `js/price/03-rodjenje.js` | priča 3 s animiranim SVG crtežima |
+| `alati/generiraj-slike.mjs` | generiranje slika preko Codexa |
+| `js/art/likovi.js` | SVG likovi (Marija, Josip, anđeli, životinje…) |
+| `js/app.js` | karta, preglednik priče, čitanje naglas, kviz |
+| `PROMPTOVI.md` | opisi slika za AI generator |
+| `slike/NN/` | ilustracije priče NN (01.webp, 02.webp…) |
+
+## Slike (AI)
+
+Slike se generiraju preko [Codex CLI](https://github.com/openai/codex) prijavljenog ChatGPT računom:
+
+```bash
+node alati/generiraj-slike.mjs --push        # sve slike koje nedostaju, push nakon svake priče
+node alati/generiraj-slike.mjs 14:3          # ponovno napravi sliku 3 u priči 14
+```
+
+Svaka scena ima sliku `slike/NN/MM.webp`. Dok slika ne postoji, prikazuje se zamjenska kartica.
+Preko slike idu animirani efekti (zvijezde, zrake, anđeli, dah…). Opisi slika su u `js/price/sve.js`
+i u [PROMPTOVI.md](PROMPTOVI.md).
+
+## Autorska prava
+
+Tekstovi su **vlastito prepričavanje za djecu**. Izvorni tekst knjige (© Lorber-Verlag 2004;
+hrv. prijevod Sara naklada) ovdje nije objavljen.
