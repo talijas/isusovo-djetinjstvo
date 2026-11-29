@@ -69,8 +69,12 @@ for (const { p, prica, s, i, png } of posao) {
   if (zadnjaPrica && zadnjaPrica !== p.id && push) objavi(zadnjaPrica);
   zadnjaPrica = p.id;
   mkdirSync(dirname(png), { recursive: true });
-  const nemaBebe = 'IMPORTANT: Jesus is NOT born yet in this scene – Mary is expecting a child, there is NO baby anywhere in the picture.';
-  const isus = prica.isus ? ISUS[prica.isus] : p.id === 3 ? (i >= 6 ? ISUS.beba : nemaBebe) : nemaBebe;
+  const trudna = 'IMPORTANT: Jesus is NOT born yet – Mary is expecting a child (gently rounded belly), there is NO baby anywhere in the picture.';
+  const djevojka = 'IMPORTANT: Mary is a young girl who is NOT pregnant (slim, no belly), and there is NO baby anywhere in the picture.';
+  const isus = prica.isus ? ISUS[prica.isus]
+    : p.id === 1 ? (i < 4 ? djevojka : trudna)
+    : p.id === 3 ? (i >= 6 ? ISUS.beba : trudna)
+    : trudna;
   const prompt = `Use your image generation tool to create ONE wide landscape (16:9) illustration for a children's picture book.
 The attached reference images show the established art style and how MARY, JOSEPH and Joseph's sons look – keep exactly the same painting style and character designs, but make a completely new composition for this scene.
 Style: ${STIL}
