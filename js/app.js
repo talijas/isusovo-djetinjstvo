@@ -1,4 +1,11 @@
-import { PRICE, DIJELOVI, UCITAJ, MJESTA } from './price/popis.js';
+import { PRICE, DIJELOVI, UCITAJ, MJESTA, verzija } from './price/popis.js';
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-verzija]');
+  if (!b) return;
+  localStorage.setItem('verzija', b.dataset.verzija);
+  document.querySelectorAll('[data-verzija]').forEach(x => x.classList.toggle('aktivan', x === b));
+});
 import { zvijezde, zrake, na, oblak, dah } from './art/likovi.js';
 
 const app = document.getElementById('app');
@@ -106,6 +113,11 @@ function prikaziKartu() {
     <header class="zaglavlje">
       <h1>Isusovo djetinjstvo</h1>
       <p>Slikovnica u 33 priče · od Nazareta do Egipta i natrag</p>
+      <div class="verzija" role="group" aria-label="Verzija priča">
+        <button type="button" data-verzija="kratko" class="${verzija() === 'kratko' ? 'aktivan' : ''}">📄 Kratko</button>
+        <button type="button" data-verzija="mladi" class="${verzija() === 'mladi' ? 'aktivan' : ''}">🧸 Za manju djecu</button>
+        <button type="button" data-verzija="stariji" class="${verzija() === 'stariji' ? 'aktivan' : ''}">📖 Za stariju djecu</button>
+      </div>
     </header>
     <div class="karta-okvir">
       <svg viewBox="0 0 1600 900" class="karta" role="img" aria-label="Karta putovanja svete obitelji">
@@ -174,7 +186,7 @@ async function prikaziPricu(id) {
   const ukupno = prica.scene.length + (prica.kviz?.length ? 1 : 0);
 
   app.innerHTML = `
-    <div class="player" id="player">
+    <div class="player${prica.prosireno ? ' dugi' : ''}" id="player">
       <div class="traka">
         <a href="#/" class="gumb-ikona" title="Natrag na kartu" aria-label="Natrag na kartu">🗺️</a>
         <div class="naslov-price"><span>${info.emoji}</span> ${prica.naslov}</div>

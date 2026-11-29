@@ -2,3 +2,4 @@
 slike/**/.log-*
 slike/**/*.png
 slike/generiranje.log
+slike/**/*.log.txt

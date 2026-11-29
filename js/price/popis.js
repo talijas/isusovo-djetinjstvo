@@ -1,4 +1,14 @@
 import { PRICE_SCENE } from './sve.js';
+import { PROSIRENO } from './prosireno.js';
+import { PROSIRENO as PROSIRENO_MLADI } from './prosireno-mladi.js';
+
+// Verzija priča: 'kratko' (prvobitni kratki tekst), 'mladi' (proširena, blaža za manju djecu)
+// ili 'stariji' (proširena, doslovno prema knjizi). Generator slika postavlja globalThis.VERZIJA.
+const VERZIJE = ['kratko', 'mladi', 'stariji'];
+export const verzija = () => {
+  const v = globalThis.VERZIJA ?? globalThis.localStorage?.getItem('verzija');
+  return VERZIJE.includes(v) ? v : 'kratko';
+};
 
 // Popis svih 33 priča iz knjige „Isusovo djetinjstvo“ (Jakovljevo evanđelje, J. Lorber).
 // `gotova: true` znači da priča ima scene u datoteci js/price/NN-*.js (vidi UCITAJ ispod).
@@ -54,6 +64,13 @@ const dvije = n => String(n).padStart(2, '0');
 PRICE.forEach(p => { p.gotova = true; });
 
 export const UCITAJ = Object.fromEntries(PRICE.map(p => [p.id, async () => {
+  const v = verzija();
+  const x = v === 'kratko' ? null : (v === 'mladi' ? PROSIRENO_MLADI : PROSIRENO)[p.id];
+  if (x) return { default: {
+    id: p.id, naslov: p.naslov, poglavlja: p.poglavlja, emoji: p.emoji, isus: x.isus ?? null, prosireno: true,
+    scene: x.scene.map(s => ({ ...s, efekti: s.efekti || [], slika: `slike/${s.slika}.webp` })),
+    kviz: x.kviz.map(([pitanje, odgovori, tocan]) => ({ pitanje, odgovori, tocan })),
+  } };
   if (p.id === 3) return import('./03-rodjenje.js');
   const d = PRICE_SCENE[p.id];
   return {

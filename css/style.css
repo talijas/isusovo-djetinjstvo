@@ -171,3 +171,12 @@ svg g[class^="anim-"], svg [class*=" anim-"], svg [class^="anim-"] { transform-b
 .zamjena b { font-size: clamp(1.4rem, 5cqh, 2.6rem); text-shadow: 0 2px 8px #0005; }
 .zamjena small { opacity: .75; }
 .efekti { mix-blend-mode: screen; }
+
+/* Proširene verzije: duži tekst */
+.dugi .titl { max-height: 38vh; overflow-y: auto; }
+.dugi .titl p { font-size: clamp(1.05rem, 2vw, 1.45rem); line-height: 1.5; text-align: left; }
+.player.dugi:fullscreen .titl { max-height: 42vh; }
+
+.verzija { display: inline-flex; margin-top: 14px; background: #fff8; border-radius: 999px; padding: 4px; gap: 4px; box-shadow: 0 2px 8px #0001; }
+.verzija button { border: none; background: none; padding: 8px 16px; border-radius: 999px; font: inherit; font-size: 1rem; color: var(--blago); cursor: pointer; }
+.verzija button.aktivan { background: var(--zlato); color: #3b2f25; font-weight: 600; }

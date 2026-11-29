@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 const KORIJEN = join(dirname(fileURLToPath(import.meta.url)), '..');
 process.chdir(KORIJEN);
 
+globalThis.VERZIJA = 'stariji'; // proširena doslovna verzija ima sve scene (i one iz blaže)
 const { PRICE, UCITAJ } = await import('../js/price/popis.js');
 const { STIL, LIKOVI, ISUS } = await import('../js/price/sve.js');
 
@@ -34,7 +35,7 @@ function codex(prompt, izlaz) {
     'exec', '--skip-git-repo-check', '--sandbox', 'workspace-write', prompt,
     ...UZORI.flatMap(u => ['-i', u]),
   ], { encoding: 'utf8', timeout: 8 * 60 * 1000 });
-  writeFileSync(izlaz.replace(/\.png$/, '.log.txt').replace(/\/(\d+)\.log/, '/.log-$1'), (r.stdout || '') + (r.stderr || ''));
+  writeFileSync(izlaz.replace(/\.png$/, '.log.txt').replace(/\/(\d+[a-z]?)\.log/, '/.log-$1'), (r.stdout || '') + (r.stderr || ''));
   return existsSync(izlaz);
 }
 
@@ -52,8 +53,9 @@ for (const p of PRICE) {
   if (!odabir.length) continue;
   const prica = (await UCITAJ[p.id]()).default;
   prica.scene.forEach((s, i) => {
-    const png = `slike/${dvije(p.id)}/${dvije(i + 1)}.png`;
-    const tocno = odabir.some(c => c.includes(':') && c.split(':')[1] == i + 1);
+    const png = s.slika.replace(/\.webp$/, '.png');
+    const ime = png.split('/').pop().replace('.png', '');
+    const tocno = odabir.some(c => c.includes(':') && (c.split(':')[1] == i + 1 || c.split(':')[1] === ime));
     const sveOve = odabir.some(c => !c.includes(':'));
     if (!tocno && !sveOve) return;
     if (tocno) { rmSync(png, { force: true }); rmSync(png.replace('.png', '.webp'), { force: true }); }
@@ -71,8 +73,9 @@ for (const { p, prica, s, i, png } of posao) {
   mkdirSync(dirname(png), { recursive: true });
   const trudna = 'IMPORTANT: Jesus is NOT born yet – Mary is expecting a child (gently rounded belly), there is NO baby anywhere in the picture.';
   const djevojka = 'IMPORTANT: Mary is a young girl who is NOT pregnant (slim, no belly), and there is NO baby anywhere in the picture.';
-  const isus = prica.isus ? ISUS[prica.isus]
-    : p.id === 1 ? djevojka // u priči 1 Marija je tek začela – trbuh se još ne vidi
+  const isus = s.isus ? (s.isus === 'trudna' ? trudna : s.isus === 'djevojka' ? djevojka : ISUS[s.isus])
+    : prica.isus ? ISUS[prica.isus]
+    : p.id === 1 ? (i < 4 ? djevojka : trudna)
     : p.id === 3 ? (i >= 6 ? ISUS.beba : trudna)
     : trudna;
   const prompt = `Use your image generation tool to create ONE wide landscape (16:9) illustration for a children's picture book.

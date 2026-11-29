@@ -4,7 +4,17 @@ Web slikovnica za djecu od 3 do 10 godina. Knjiga *Isusovo djetinjstvo – Jakov
 (300 poglavlja) podijeljena je u **33 kratke priče** u 6 dijelova. Svaka priča ima animirane scene,
 čitanje naglas i kratki kviz.
 
-Sve 33 priče imaju tekst, scene i kviz (204 scene ukupno). Priča 3 ima i animirane SVG crteže.
+Sve 33 priče imaju tekst, scene i kviz. Priča 3 ima i animirane SVG crteže.
+
+## Tri verzije
+
+Na početnoj stranici bira se verzija (izbor se pamti):
+
+| Gumb | Verzija | Datoteka |
+|---|---|---|
+| 📄 Kratko | prvobitni kratki tekst (204 scene) | `js/price/sve.js` |
+| 🧸 Za manju djecu | proširena, bez nasilnih prizora | `js/price/prosireno-mladi.js` |
+| 📖 Za stariju djecu | proširena, doslovno prema knjizi (278 scena) | `js/price/prosireno.js` |
 
 ## Pokretanje na računalu
 
