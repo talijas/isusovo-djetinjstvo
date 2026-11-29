@@ -72,7 +72,7 @@ for (const { p, prica, s, i, png } of posao) {
   const trudna = 'IMPORTANT: Jesus is NOT born yet – Mary is expecting a child (gently rounded belly), there is NO baby anywhere in the picture.';
   const djevojka = 'IMPORTANT: Mary is a young girl who is NOT pregnant (slim, no belly), and there is NO baby anywhere in the picture.';
   const isus = prica.isus ? ISUS[prica.isus]
-    : p.id === 1 ? (i < 4 ? djevojka : trudna)
+    : p.id === 1 ? djevojka // u priči 1 Marija je tek začela – trbuh se još ne vidi
     : p.id === 3 ? (i >= 6 ? ISUS.beba : trudna)
     : trudna;
   const prompt = `Use your image generation tool to create ONE wide landscape (16:9) illustration for a children's picture book.
