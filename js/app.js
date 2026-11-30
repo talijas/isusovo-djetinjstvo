@@ -314,11 +314,9 @@ function efektiSloj(efekti = []) {
   let s = '';
   if (e.has('zvijezde')) s += zvijezde(70, { visina: 400, pocetak: 4 });
   if (e.has('zrake')) s += `<g opacity=".3">${zrake(800, 450, '#fff6c0')}</g>`;
-  if (e.has('sjaj') || e.has('izlazak')) s += `<ellipse cx="800" cy="560" rx="500" ry="300" fill="#ffe9a0" opacity=".07" class="anim-sjaj"/>`;
   if (e.has('andjeli')) s += Array.from({ length: 24 }, (_, k) => `<circle cx="${(k * 137) % 1600}" cy="${80 + (k * 89) % 420}" r="${3 + (k % 4)}" fill="#fff6c8" class="anim-iskra" style="animation-delay:-${(k * .41).toFixed(2)}s"/>`).join('');
   if (e.has('dah')) s += dah(700, 640) + dah(880, 640).replace('anim-dah', 'anim-dah anim-dah-2');
   if (e.has('oblak')) s += `<g class="anim-oblak-pulsira" opacity=".5">${oblak(1050, 560, 2.6, '', '#fff')}</g>`;
-  if (e.has('tisina')) s += `<rect width="1600" height="900" fill="#9fb8ff" opacity=".08" class="anim-sjaj"/>`;
   return `<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid meet" class="efekti">${s}</svg>`;
 }
 
