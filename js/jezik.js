@@ -101,7 +101,7 @@ export const UI_HR = {
   kratkoK: 'Kratko',
   mladiK: 'Manja djeca',
   starijiK: 'Starija djeca',
-  verzijaOpis: 'Kratko i Manja djeca: karta s oblačićima · Starija djeca: kartice sa slikama',
+  verzijaOpis: 'Kratko: najkraći tekst · Manja djeca: proširena, bez nasilnih prizora · Starija djeca: proširena, prema knjizi',
   izgled: 'Izgled',
   temaAuto: 'Auto',
   temaSvijetlo: 'Svijetlo',

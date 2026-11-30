@@ -9,8 +9,9 @@ Sve 33 priče imaju tekst, scene i kviz. Priča 3 ima i animirane SVG crteže.
 ## Izgled
 
 - **Dobrodošlica** kod svakog otvaranja aplikacije (naslov i uvod iz knjige).
-- **Kratko i Za manju djecu:** početna je karta s oblačićima, ispod nje „Nastavi gdje si stao“ i popis priča.
-- **Za stariju djecu:** kartice sa slikama po dijelovima i velika kartica „Nastavi čitati“; karta je u izborniku.
+- **Izbornik** (Priče · Karta · Postavke) isti je za sve verzije: lijevo na računalu, dolje na mobitelu.
+- **Kratko i Za manju djecu:** početna je karta s oblačićima, „Nastavi gdje si stao“ i sve priče kao oblačići.
+- **Za stariju djecu:** velika kartica „Nastavi čitati“ i kartice sa slikama po dijelovima.
 - **Postavke:** verzija priča, jezik, izgled (auto / svijetlo / tamno), čitanje naglas, veličina slova,
   čitanje bez interneta i upute za dodavanje na početni zaslon.
 - Aplikacija pamti gdje si stao (priču i sliku) i koje su priče pročitane (`localStorage`).

@@ -20,7 +20,6 @@ const ls = {
 const tema = () => ['auto', 'svijetlo', 'tamno'].includes(ls.get('tema')) ? ls.get('tema') : 'auto';
 const SLOVA = [0.9, 1, 1.15, 1.3];
 const slova = () => SLOVA.includes(+ls.get('slova')) ? +ls.get('slova') : 1;
-const stariji = () => verzija() === 'stariji';
 
 function primijeniIzgled() {
   const t = tema(), h = document.documentElement;
@@ -104,6 +103,7 @@ async function usmjeri() {
   if (m) { dobrodoslicaVidjena = true; return prikaziPricu(+m[1], m[2] ? +m[2] - 1 : 0); }
   if (h === '#/postavke') { dobrodoslicaVidjena = true; return prikaziPostavke(); }
   if (h === '#/karta') { dobrodoslicaVidjena = true; return prikaziKartuStariji(); }
+  if (h === '#/dobrodoslica') return prikaziDobrodoslicu();
   if (!dobrodoslicaVidjena) return prikaziDobrodoslicu();
   prikaziPocetnu();
   window.scrollTo(0, 0);
@@ -140,14 +140,14 @@ function prikaziDobrodoslicu() {
 
 // ---------- Okvir stranica (izbornik) ----------
 function okvir(aktivno, sadrzaj) {
-  const st = stariji();
-  const stavke = st
+  // izbornik je uvijek na istom mjestu; za Kratko i Manja djeca priče i karta su na istoj kartici
+  const stavke = verzija() === 'stariji'
     ? [['#/', IK.knjiga, UI.priceNav, 'pocetna'], ['#/karta', IK.karta, UI.kartaNav, 'karta'], ['#/postavke', IK.postavke, UI.postavke, 'postavke']]
     : [['#/', IK.karta, UI.kartaIPrice, 'pocetna'], ['#/postavke', IK.postavke, UI.postavke, 'postavke']];
   app.innerHTML = `
-    <div class="ljuska ${st ? 'ljuska-stariji' : 'ljuska-mladi'}">
+    <div class="ljuska ljuska-stariji">
       <nav class="izbornik" aria-label="${esc(UI.naslov)}">
-        <a href="#/" class="izbornik-znak"><small>${UI.slikovnica}</small>${UI.naslov}</a>
+        <a href="#/dobrodoslica" class="izbornik-znak"><small>${UI.slikovnica}</small>${UI.naslov}</a>
         ${stavke.map(([h, i, t, k]) => `<a href="${h}" class="izbornik-stavka"${k === aktivno ? ' aria-current="page"' : ''}>${ik(i)}<span>${t}</span></a>`).join('')}
       </nav>
       <main class="sadrzaj">${sadrzaj}</main>
@@ -302,9 +302,11 @@ function znacka(p, procitane, z) {
 // ---------- Početna ----------
 function prikaziPocetnu() {
   document.title = UI.naslovStranice;
-  (stariji() ? pocetnaStariji : pocetnaMladi)();
+  // izbornik je isti za sve verzije; mijenja se samo sadržaj početne
+  (verzija() === 'stariji' ? pocetnaStariji : pocetnaMladi)();
 }
 
+// Početna za Kratko i Manja djeca: karta, „Nastavi“ i sve priče kao oblačići
 function pocetnaMladi() {
   const procitane = napredak.procitane(), z = napredak.zadnje();
   const redovi = DIJELOVI.map(d => `
@@ -324,9 +326,11 @@ function pocetnaMladi() {
     </div>`).join('');
 
   okvir('pocetna', `
-    <header class="glava">
-      <h1>${UI.naslov}</h1>
-      <p>${UI.podnaslov}</p>
+    <header class="glava glava-stariji">
+      <a href="#/dobrodoslica" class="glava-poveznica">
+        <small>${UI.slikovnica}</small>
+        <h1>${UI.naslov}</h1>
+      </a>
     </header>
     <div class="mladi-raspored">
       <div class="mladi-karta">${kartaHTML()}<p class="savjet">${UI.savjetKarta}</p></div>
@@ -379,15 +383,17 @@ function pocetnaStariji() {
   }).join('');
   okvir('pocetna', `
     <header class="glava glava-stariji">
-      <small>${UI.slikovnica}</small>
-      <h1>${UI.naslov}</h1>
+      <a href="#/dobrodoslica" class="glava-poveznica">
+        <small>${UI.slikovnica}</small>
+        <h1>${UI.naslov}</h1>
+      </a>
     </header>
     ${junak}
     ${dijelovi}`);
 }
 
 function prikaziKartuStariji() {
-  if (!stariji()) { location.replace('#/'); return; }
+  if (verzija() !== 'stariji') { location.replace('#/'); return; }
   document.title = `${UI.kartaNav} – ${UI.naslov}`;
   okvir('karta', `
     <header class="glava"><h1>${UI.kartaNav}</h1><p>${UI.podnaslov}</p></header>

@@ -109,6 +109,7 @@ dialog::backdrop { background: #1d171280; }
 }
 .izbornik-stavka[aria-current] { color: var(--tekst); font-weight: 900; }
 
+.glava-poveznica { display: inline-block; text-decoration: none; }
 .glava { padding: calc(28px + env(safe-area-inset-top)) 0 14px; }
 .glava h1 { margin: 0; font-size: clamp(1.6rem, 6vw, 2rem); font-weight: 900; line-height: 1.1; }
 .glava p { margin: 4px 0 0; font-size: .9rem; font-weight: 700; color: var(--blago); }
@@ -152,7 +153,7 @@ dialog::backdrop { background: #1d171280; }
 .postaja .aura { fill: var(--zlato); opacity: .45; animation: puls 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
 .oznaka-ovdje { fill: var(--tekst); }
 .tekst-ovdje { fill: var(--pozadina); font: 900 28px var(--font); }
-.karta-savjet { position: absolute; right: 10px; bottom: 10px; padding: 4px 10px; border-radius: 999px; background: var(--kartica); opacity: .92; font-size: .75rem; font-weight: 800; color: var(--blago); pointer-events: none; }
+.karta-savjet { position: absolute; left: 50%; top: 10px; translate: -50% 0; white-space: nowrap; padding: 4px 10px; border-radius: 999px; background: var(--kartica); opacity: .92; font-size: .75rem; font-weight: 800; color: var(--blago); pointer-events: none; }
 .karta-okvir[data-mjerilo="vise"] .karta-savjet { display: none; }
 .karta-zum { position: absolute; left: 10px; top: 10px; display: flex; flex-direction: column; gap: 6px; }
 .karta-zum button { width: 40px; height: 40px; border-radius: 12px; border: 0; background: var(--kartica); color: var(--tekst); font-size: 1.4rem; font-weight: 900; cursor: pointer; box-shadow: 0 2px 8px var(--sjena); }
@@ -193,11 +194,15 @@ dialog::backdrop { background: #1d171280; }
 .ploca-mjehurici { display: none; }
 
 @media (min-width: 900px) {
-  .mladi-raspored { flex-direction: row; align-items: flex-start; gap: 28px; }
-  .mladi-karta { flex: 1 1 auto; min-width: 0; position: sticky; top: 16px; }
-  .mladi-strana { flex: 0 0 380px; }
-  .pomakni, .popis-redovi { display: none; }
-  .ploca-mjehurici { display: flex; flex-direction: column; gap: 10px; background: var(--kartica); border-radius: 24px; padding: 18px; box-shadow: 0 4px 14px var(--sjena); }
+  /* računalo: velika karta preko cijele širine, ispod „Nastavi“ i sve priče */
+  .mladi-raspored { gap: 22px; margin-top: 28px; }
+  .mladi-strana { gap: 18px; }
+  .mladi-strana .nastavi { max-width: 560px; }
+  .pomakni, .ploca-mjehurici { display: none; }
+  .popis-redovi { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px 14px; }
+  .dio-redovi { display: contents; }
+  .dio-redovi h2 { grid-column: 1 / -1; margin-top: 14px; font-size: 1.2rem; }
+  .ploca-mjehurici-neiskoristeno { display: flex; flex-direction: column; gap: 10px; background: var(--kartica); border-radius: 24px; padding: 18px; box-shadow: 0 4px 14px var(--sjena); }
   .ploca-mjehurici h2 { margin: 0; font-size: 1.15rem; font-weight: 900; }
   .dio-mjehurici { display: flex; flex-direction: column; gap: 6px; }
   .dio-mjehurici h3 { margin: 0; font-size: .9rem; }
@@ -313,9 +318,10 @@ dialog::backdrop { background: #1d171280; }
   .gumb-ikona { width: 42px; height: 42px; font-size: 1.1rem; }
   .strelica { width: 52px; height: 52px; font-size: 2rem; }
   .traka { gap: 6px; padding: 8px 10px; }
-  .pozornica { margin: 0; flex: 0 0 auto; height: 56.25vw; }
+  /* slika i tekst zajedno na sredini između gornje trake i strelica (kod kratkog teksta nema praznine ispod) */
+  .pozornica { margin: auto 0 0; flex: 0 0 auto; height: 56.25vw; }
   .okvir { border-radius: 0; }
-  .titl { flex: 1; min-height: 0; overflow-y: auto; text-align: left; padding: 14px 20px 4px; }
+  .titl { flex: 0 1 auto; min-height: 0; overflow-y: auto; text-align: left; padding: 16px 20px 4px; margin-bottom: auto; }
   .tockice { gap: 6px; }
   .tockice button { width: 10px; height: 10px; }
   .kviz-aktivan .pozornica { flex: 1; height: auto; margin: 0 10px 10px; }

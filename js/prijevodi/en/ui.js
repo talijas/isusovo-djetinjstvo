@@ -75,7 +75,7 @@ export const UI = {
   kratkoK: 'Short',
   mladiK: 'Younger kids',
   starijiK: 'Older kids',
-  verzijaOpis: 'Short and Younger kids: map with bubbles · Older kids: cards with pictures',
+  verzijaOpis: 'Short: the shortest text · Younger kids: expanded, without violent scenes · Older kids: expanded, following the book',
   izgled: 'Appearance',
   temaAuto: 'Auto',
   temaSvijetlo: 'Light',
