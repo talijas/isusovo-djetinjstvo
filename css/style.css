@@ -1,6 +1,8 @@
 /* ---------- Boje: svijetlo, tamno i automatski (po uređaju) ---------- */
 :root {
-  color-scheme: light;
+  /* „light dark“ (a ne samo „light“): tako preglednici (Samsung Internet, Chrome) znaju da stranica
+     ima vlastiti tamni način i ne zatamnjuju je sami – inače svijetla pozadina postane smeđa */
+  color-scheme: light dark;
   --pozadina: #fdf6e7;
   --tekst: #3b2f25;
   --blago: #6b5c4b;
