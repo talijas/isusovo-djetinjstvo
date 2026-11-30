@@ -16,6 +16,13 @@ Na početnoj stranici bira se verzija (izbor se pamti):
 | 🧸 Za manju djecu | proširena, bez nasilnih prizora | `js/price/prosireno-mladi.js` |
 | 📖 Za stariju djecu | proširena, doslovno prema knjizi (278 scena) | `js/price/prosireno.js` |
 
+## Jezici
+
+Gumbi 🇭🇷 HR / 🇬🇧 EN / 🇩🇪 DE mijenjaju jezik cijele aplikacije (i čitanja naglas).
+Prijevodi su u `js/prijevodi/en/` i `js/prijevodi/de/`: `ui.js` (sučelje), `kratko.js`,
+`prosireno-1…6.js` (scene po oznaci slike) i `mladi.js` (samo scene koje su u blažoj verziji drukčije).
+Što nije prevedeno, prikazuje se na hrvatskom.
+
 ## Pokretanje na računalu
 
 ```bash
