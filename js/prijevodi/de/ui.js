@@ -17,7 +17,7 @@ export const UI = {
   info: `<h3>Über dieses Bilderbuch</h3>
       <p>Die Geschichten sind <b>frei nacherzählt für Kinder von 3 bis 10 Jahren</b> nach dem Buch
       <i>Die Jugend Jesu – Das Jakobus-Evangelium</i> (J. Lorber).
-      Der Originaltext des Buches ist hier nicht veröffentlicht.</p>
+      Abgesehen von der kurzen Einleitung auf dem Startbildschirm ist der Originaltext des Buches hier nicht veröffentlicht.</p>
       <p>Es gibt drei Versionen: <b>Kurz</b> (der kürzeste Text), <b>Für kleinere Kinder</b> (ausführlicher, ohne Gewaltszenen)
       und <b>Für größere Kinder</b> (ausführlicher, folgt dem Buch genau).</p>
       <p>Bei jeder Geschichte steht, aus welchen Kapiteln sie stammt.</p>
@@ -40,6 +40,65 @@ export const UI = {
   pitanje: 'Frage',
   tocno: 'Richtig!',
   pokusajPonovno: 'Versuch es noch einmal!',
+
+  dobNaslov: 'DIE KINDHEIT JESU',
+  dobPodnaslov: 'nacherzählt nach dem gleichnamigen Buch',
+  dobKnjiga: 'Die große und freudige Offenbarung des Jakobus über die Kindheit Jesu, von der Zeit an, als Josef Maria zu sich nahm',
+  dobUvod: 'Jakobus, einer der Söhne Josefs, hat all dies aufgeschrieben. Doch mit der Zeit ist vieles verloren gegangen, sodass dieses Evangelium nicht als echt in die Heilige Schrift aufgenommen werden konnte. Ich aber will dir die ursprüngliche große, freudige Offenbarung des Jakobus über das Kommen des Heilands geben, nur vom Beginn der oben genannten Zeit an. Außerdem hat Jakobus auch das Leben Marias von ihrer Geburt an sowie das Leben Josefs beschrieben. Also, schreibe das erste Kapitel!',
+  dobPotpis: 'empfangen und aufgeschrieben von Jakob Lorber',
+  zapocni: 'Lesen beginnen',
+  slikaDobrodoslice: 'Die Geburt Jesu in der Höhle',
+
+  slikovnica: 'Bilderbuch',
+  kartaIPrice: 'Karte und Geschichten',
+  priceNav: 'Geschichten',
+  kartaNav: 'Karte',
+  postavke: 'Einstellungen',
+  natrag: 'Zurück',
+  nastaviGdjeSiStao: 'Weiterlesen, wo du aufgehört hast',
+  nastaviCitati: 'Weiterlesen',
+  pocniCitati: 'Lesen beginnen',
+  nastavi: 'Weiter',
+  staoSiKod: 'Du bist bei Bild {i} von {n} stehen geblieben.',
+  prvaPrica: 'Die erste Geschichte wartet auf dich.',
+  svePrice: 'Alle Geschichten',
+  pomakniDolje: 'Alle Geschichten – nach unten scrollen',
+  procitano: '✓ gelesen',
+  citasSada: 'liest du gerade',
+  ovdjeSi: 'Du bist hier',
+  rasiriPrste: 'Mit zwei Fingern vergrößern',
+  savjetKarta: 'Tippe auf eine Blase auf der Karte, um eine Geschichte zu öffnen.',
+  uvecaj: 'Karte vergrößern',
+  umanji: 'Karte verkleinern',
+  price: 'Geschichten',
+
+  kratkoK: 'Kurz',
+  mladiK: 'Kleinere Kinder',
+  starijiK: 'Größere Kinder',
+  verzijaOpis: 'Kurz und Kleinere Kinder: Karte mit Blasen · Größere Kinder: Karten mit Bildern',
+  izgled: 'Aussehen',
+  temaAuto: 'Auto',
+  temaSvijetlo: 'Hell',
+  temaTamno: 'Dunkel',
+  temaOpis: 'Auto folgt der Einstellung deines Handys oder Computers.',
+  citajAuto: 'Vorlesen',
+  velicinaSlova: 'Schriftgröße',
+  manjaSlova: 'Kleinere Schrift',
+  vecaSlova: 'Größere Schrift',
+  offNaslov: 'Lesen ohne Internet',
+  offOpis: 'Alle Geschichten und Bilder auf dem Gerät speichern (etwa 90 MB). Danach funktioniert alles auch ohne Empfang.',
+  offGumb: 'Für Offline-Lesen speichern',
+  offSpremam: 'Bilder werden gespeichert… {a} von {b}',
+  offGotovo: '✓ Alles ist gespeichert – die App funktioniert ohne Internet.',
+  offGreska: 'Das Speichern wurde nicht beendet. Versuche es erneut, wenn du online bist.',
+  offNema: 'Dieser Browser unterstützt kein Offline-Lesen.',
+  dodajNaslov: 'Zum Startbildschirm hinzufügen',
+  dodajIphone: '<b>iPhone/iPad:</b> in Safari auf Teilen tippen, dann „Zum Home-Bildschirm“.',
+  dodajAndroid: '<b>Android:</b> in Chrome auf ⋮ tippen, dann „App installieren“.',
+  dodajOpis: 'Das Symbol öffnet sich dann im Vollbild, wie eine echte App.',
+  instaliraj: 'App installieren',
+  instalirano: '✓ Die App ist installiert.',
+  oAplikaciji: 'Für Eltern und Lehrer',
 };
 
 export const DIJELOVI = { 1: 'Vor der Geburt', 2: 'Betlehem', 3: 'Flucht nach Ägypten', 4: 'Leben in Ostrazine', 5: 'Lehren und Spiele', 6: 'Rückkehr nach Nazaret' };

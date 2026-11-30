@@ -92,6 +92,20 @@ export const UCITAJ = Object.fromEntries(PRICE.map(p => [p.id, async () => {
   return { default: T ? prevedi(prica, T, v) : prica };
 }]));
 
+// Sve slike svih verzija (za spremanje za čitanje bez interneta)
+export async function sveSlike() {
+  const s = new Set();
+  for (const p of PRICE) {
+    if (p.id === 3) (await import('./03-rodjenje.js')).default.scene.forEach(x => x.slika && s.add(x.slika));
+    else PRICE_SCENE[p.id]?.scene.forEach((_, i) => s.add(`slike/${dvije(p.id)}/${dvije(i + 1)}.webp`));
+    for (const X of [PROSIRENO, PROSIRENO_MLADI]) X[p.id]?.scene.forEach(x => s.add(`slike/${x.slika}.webp`));
+  }
+  return [...s];
+}
+
+// Sličica priče (prva slika kratke verzije)
+export const slicica = id => `slike/${dvije(id)}/01.webp`;
+
 // Preko hrvatske priče stavi prijevod (što nije prevedeno, ostaje hrvatski).
 // kratko: scene po redu; proširene: scene po oznaci slike ('NN/MMa').
 function prevedi(prica, T, v) {

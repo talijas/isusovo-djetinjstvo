@@ -2,10 +2,23 @@
 <html lang="hr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Isusovo djetinjstvo – priče za djecu</title>
   <meta name="description" content="Animirana slikovnica za djecu: priče iz Isusova djetinjstva, od Nazareta do Egipta i natrag.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⭐</text></svg>">
+  <meta name="theme-color" content="#fdf6e7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#19140f" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="ikone/ikona.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="ikone/ikona-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Isusovo djetinjstvo">
+  <script>
+    // tema prije prvog crtanja (da ne bljesne svijetlo u tamnom načinu)
+    try { var t = localStorage.getItem('tema'); if (t === 'svijetlo' || t === 'tamno') document.documentElement.dataset.tema = t; } catch (e) {}
+  </script>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>

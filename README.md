@@ -6,9 +6,30 @@ Web slikovnica za djecu od 3 do 10 godina. Knjiga *Isusovo djetinjstvo – Jakov
 
 Sve 33 priče imaju tekst, scene i kviz. Priča 3 ima i animirane SVG crteže.
 
+## Izgled
+
+- **Dobrodošlica** kod svakog otvaranja aplikacije (naslov i uvod iz knjige).
+- **Kratko i Za manju djecu:** početna je karta s oblačićima, ispod nje „Nastavi gdje si stao“ i popis priča.
+- **Za stariju djecu:** kartice sa slikama po dijelovima i velika kartica „Nastavi čitati“; karta je u izborniku.
+- **Postavke:** verzija priča, jezik, izgled (auto / svijetlo / tamno), čitanje naglas, veličina slova,
+  čitanje bez interneta i upute za dodavanje na početni zaslon.
+- Aplikacija pamti gdje si stao (priču i sliku) i koje su priče pročitane (`localStorage`).
+- Tamni način na „Auto“ prati postavku uređaja.
+
+## Aplikacija na mobitelu (bez interneta)
+
+Aplikacija je PWA: otvori se u pregledniku i doda na početni zaslon.
+
+- **iPhone/iPad:** Safari → Dijeli → „Dodaj na početni zaslon“.
+- **Android:** Chrome → ⋮ → „Instaliraj aplikaciju“.
+
+`sw.js` sprema kod i prijevode pri prvom otvaranju; slike se spremaju dok se gledaju ili sve odjednom
+(oko 90 MB) gumbom **Postavke → Spremi za čitanje bez interneta**. Kad se promijeni popis datoteka
+u `sw.js`, povećajte `VERZIJA` u njemu.
+
 ## Tri verzije
 
-Na početnoj stranici bira se verzija (izbor se pamti):
+U Postavkama se bira verzija (izbor se pamti):
 
 | Gumb | Verzija | Datoteka |
 |---|---|---|
@@ -18,7 +39,7 @@ Na početnoj stranici bira se verzija (izbor se pamti):
 
 ## Jezici
 
-Gumbi 🇭🇷 HR / 🇬🇧 EN / 🇩🇪 DE mijenjaju jezik cijele aplikacije (i čitanja naglas).
+U Postavkama HR / EN / DE mijenja jezik cijele aplikacije (i čitanja naglas).
 Prijevodi su u `js/prijevodi/en/` i `js/prijevodi/de/`: `ui.js` (sučelje), `kratko.js`,
 `prosireno-1…6.js` (scene po oznaci slike) i `mladi.js` (samo scene koje su u blažoj verziji drukčije).
 Što nije prevedeno, prikazuje se na hrvatskom.
@@ -71,4 +92,5 @@ i u [PROMPTOVI.md](PROMPTOVI.md).
 ## Autorska prava
 
 Tekstovi su **vlastito prepričavanje za djecu**. Izvorni tekst knjige (© Lorber-Verlag 2004;
-hrv. prijevod Sara naklada) ovdje nije objavljen.
+hrv. prijevod Sara naklada) ovdje nije objavljen, osim kratkog uvodnog odlomka na ekranu dobrodošlice
+(citat s navedenim izvorom; engleski i njemački prijevod tog odlomka su vlastiti).

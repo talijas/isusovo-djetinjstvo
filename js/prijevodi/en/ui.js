@@ -17,7 +17,7 @@ export const UI = {
   info: `<h3>About this picture book</h3>
       <p>The stories are <b>freely retold for children aged 3 to 10</b> from the book
       <i>The Childhood of Jesus – The Gospel of James</i> (J. Lorber).
-      The original text of the book is not published here.</p>
+      Apart from the short introduction on the start screen, the original text of the book is not published here.</p>
       <p>There are three versions: <b>Short</b> (the shortest text), <b>For younger children</b> (expanded, without violent scenes)
       and <b>For older children</b> (expanded, closely following the book).</p>
       <p>Each story shows which chapters of the book it comes from.</p>
@@ -40,6 +40,65 @@ export const UI = {
   pitanje: 'Question',
   tocno: 'Correct!',
   pokusajPonovno: 'Try again!',
+
+  dobNaslov: 'THE CHILDHOOD OF JESUS',
+  dobPodnaslov: 'retold from the book of the same name',
+  dobKnjiga: 'James’s great and joyful revelation of the childhood of Jesus, from the time when Joseph took Mary to himself',
+  dobUvod: 'James, one of Joseph’s sons, wrote all of this down. But over time much of it was lost, so this gospel could not be included in Holy Scripture as authentic. But I will give you James’s original great, joyful revelation of the coming of the Saviour, only from the beginning of the time mentioned above. Besides this, James also wrote the life of Mary from her birth, as well as the life of Joseph. So, write the first chapter!',
+  dobPotpis: 'received and written down by Jakob Lorber',
+  zapocni: 'Start reading',
+  slikaDobrodoslice: 'The birth of Jesus in the cave',
+
+  slikovnica: 'Picture book',
+  kartaIPrice: 'Map and stories',
+  priceNav: 'Stories',
+  kartaNav: 'Map',
+  postavke: 'Settings',
+  natrag: 'Back',
+  nastaviGdjeSiStao: 'Continue where you left off',
+  nastaviCitati: 'Continue reading',
+  pocniCitati: 'Start reading',
+  nastavi: 'Continue',
+  staoSiKod: 'You stopped at picture {i} of {n}.',
+  prvaPrica: 'The first story is waiting for you.',
+  svePrice: 'All stories',
+  pomakniDolje: 'All stories – scroll down',
+  procitano: '✓ read',
+  citasSada: 'reading now',
+  ovdjeSi: 'You are here',
+  rasiriPrste: 'Spread two fingers to zoom',
+  savjetKarta: 'Tap a bubble on the map to open a story.',
+  uvecaj: 'Zoom in',
+  umanji: 'Zoom out',
+  price: 'Stories',
+
+  kratkoK: 'Short',
+  mladiK: 'Younger kids',
+  starijiK: 'Older kids',
+  verzijaOpis: 'Short and Younger kids: map with bubbles · Older kids: cards with pictures',
+  izgled: 'Appearance',
+  temaAuto: 'Auto',
+  temaSvijetlo: 'Light',
+  temaTamno: 'Dark',
+  temaOpis: 'Auto follows the setting of your phone or computer.',
+  citajAuto: 'Read aloud',
+  velicinaSlova: 'Text size',
+  manjaSlova: 'Smaller text',
+  vecaSlova: 'Larger text',
+  offNaslov: 'Reading without internet',
+  offOpis: 'Save all stories and pictures on this device (about 90 MB). After that everything works without a signal.',
+  offGumb: 'Save for offline reading',
+  offSpremam: 'Saving pictures… {a} of {b}',
+  offGotovo: '✓ Everything is saved – the app works without internet.',
+  offGreska: 'Saving did not finish. Try again when you are online.',
+  offNema: 'This browser does not support offline reading.',
+  dodajNaslov: 'Add to home screen',
+  dodajIphone: '<b>iPhone/iPad:</b> in Safari tap Share, then “Add to Home Screen”.',
+  dodajAndroid: '<b>Android:</b> in Chrome tap ⋮, then “Install app”.',
+  dodajOpis: 'The icon then opens full screen, like a real app.',
+  instaliraj: 'Install app',
+  instalirano: '✓ The app is installed.',
+  oAplikaciji: 'For parents and teachers',
 };
 
 export const DIJELOVI = { 1: 'Before the Birth', 2: 'Bethlehem', 3: 'Flight into Egypt', 4: 'Life in Ostracine', 5: 'Lessons and Games', 6: 'Return to Nazareth' };

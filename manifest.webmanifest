@@ -1,0 +1,19 @@
+{
+  "name": "Isusovo djetinjstvo",
+  "short_name": "Isusovo djet.",
+  "description": "Animirana slikovnica za djecu: priče iz Isusova djetinjstva, od Nazareta do Egipta i natrag.",
+  "lang": "hr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fdf6e7",
+  "theme_color": "#fdf6e7",
+  "categories": ["books", "education", "kids"],
+  "icons": [
+    { "src": "ikone/ikona.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "ikone/ikona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikone/ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikone/ikona-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
