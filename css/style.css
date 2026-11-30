@@ -180,3 +180,6 @@ svg g[class^="anim-"], svg [class*=" anim-"], svg [class^="anim-"] { transform-b
 .verzija { display: inline-flex; margin-top: 14px; background: #fff8; border-radius: 999px; padding: 4px; gap: 4px; box-shadow: 0 2px 8px #0001; }
 .verzija button { border: none; background: none; padding: 8px 16px; border-radius: 999px; font: inherit; font-size: 1rem; color: var(--blago); cursor: pointer; }
 .verzija button.aktivan { background: var(--zlato); color: #3b2f25; font-weight: 600; }
+.verzija.jezici { margin: 0 0 10px; }
+.verzija.jezici button { padding: 5px 12px; font-size: .9rem; }
+.verzija { flex-wrap: wrap; justify-content: center; }

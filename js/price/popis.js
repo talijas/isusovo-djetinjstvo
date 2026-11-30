@@ -1,6 +1,7 @@
 import { PRICE_SCENE } from './sve.js';
 import { PROSIRENO } from './prosireno.js';
 import { PROSIRENO as PROSIRENO_MLADI } from './prosireno-mladi.js';
+import { prijevod } from '../jezik.js';
 
 // Verzija priča: 'kratko' (prvobitni kratki tekst), 'mladi' (proširena, blaža za manju djecu)
 // ili 'stariji' (proširena, doslovno prema knjizi). Generator slika postavlja globalThis.VERZIJA.
@@ -65,16 +66,18 @@ PRICE.forEach(p => { p.gotova = true; });
 
 export const UCITAJ = Object.fromEntries(PRICE.map(p => [p.id, async () => {
   const v = verzija();
+  const T = await prijevod();
   const x = v === 'kratko' ? null : (v === 'mladi' ? PROSIRENO_MLADI : PROSIRENO)[p.id];
-  if (x) return { default: {
+  let prica;
+  if (x) prica = {
     id: p.id, naslov: p.naslov, poglavlja: p.poglavlja, emoji: p.emoji, isus: x.isus ?? null, prosireno: true,
     scene: x.scene.map(s => ({ ...s, efekti: s.efekti || [], slika: `slike/${s.slika}.webp` })),
     kviz: x.kviz.map(([pitanje, odgovori, tocan]) => ({ pitanje, odgovori, tocan })),
-  } };
-  if (p.id === 3) return import('./03-rodjenje.js');
-  const d = PRICE_SCENE[p.id];
-  return {
-    default: {
+  };
+  else if (p.id === 3) prica = (await import('./03-rodjenje.js')).default;
+  else {
+    const d = PRICE_SCENE[p.id];
+    prica = {
       id: p.id,
       naslov: p.naslov,
       poglavlja: p.poglavlja,
@@ -84,9 +87,29 @@ export const UCITAJ = Object.fromEntries(PRICE.map(p => [p.id, async () => {
         naslov, tekst, prompt, efekti, slika: `slike/${dvije(p.id)}/${dvije(i + 1)}.webp`,
       })),
       kviz: d.kviz.map(([pitanje, odgovori, tocan]) => ({ pitanje, odgovori, tocan })),
-    },
-  };
+    };
+  }
+  return { default: T ? prevedi(prica, T, v) : prica };
 }]));
+
+// Preko hrvatske priče stavi prijevod (što nije prevedeno, ostaje hrvatski).
+// kratko: scene po redu; proširene: scene po oznaci slike ('NN/MMa').
+function prevedi(prica, T, v) {
+  const id = prica.id;
+  const kratko = T.kratko?.[id], st = T.prosireno?.[id], ml = v === 'mladi' ? T.mladi?.[id] : null;
+  const scena = (s, i) => {
+    const t = !prica.prosireno ? kratko?.s?.[i]
+      : ml?.s?.[s.slika.slice(6, -5)] ?? st?.s?.[s.slika.slice(6, -5)];
+    return t ? { ...s, naslov: t[0], tekst: t[1] } : s;
+  };
+  const kv = !prica.prosireno ? kratko?.k : ml?.k ?? st?.k;
+  return {
+    ...prica,
+    naslov: T.price?.[id] ?? prica.naslov,
+    scene: prica.scene.map(scena),
+    kviz: prica.kviz.map((q, n) => kv?.[n] ? { ...q, pitanje: kv[n][0], odgovori: kv[n][1] } : q),
+  };
+}
 
 // Mjesta na karti (koordinate u viewBoxu 1600x900)
 export const MJESTA = [
