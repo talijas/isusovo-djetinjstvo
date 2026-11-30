@@ -1,1 +1,114 @@
-export const P5 = {};
+// Expanded version (older children), stories 23–28 – English.
+export const P5 = {
+  23: {
+    s: {
+      '23/01': ['Joseph’s Questions', 'Joseph asked Jesus: “If many people will remain pagans even after you, why have you come?” Jesus pointed to the sky: “Joseph, every star you see is a world, and there are countless more that no one has seen. My coming is for all of them! One day everyone will know that there is only one God and one Father.” Joseph, Cyrenius and Jonathan listened in amazement.'],
+      '23/02': ['The Great Path', 'Jesus said: “One day wicked people will seize the Lord and nail him to a cross.” Everyone was horrified. Cyrenius cried: “I have two hundred thousand soldiers! I won’t let anyone do that!” Jesus smiled: “Whoever does not know what he is doing must be forgiven. But they will not be able to defeat the Lord. He will soon rise again and open the gates of eternal life to everyone!”'],
+      '23/03': ['Mary Listens', 'Mary came over: “You’re being naughty today, my little son!” Jesus looked at her seriously: “When some neighbour comes, everyone runs to meet her. Everyone fusses over Tullia, but no one notices me, who gave her life.” Mary thought about it. Joseph said: “We love you, we only hide it from the world.” “Don’t hide love,” said Jesus. Then Mary hugged him tightly and kissed him all over.'],
+      '23/04': ['James Listens', 'James said: “You could blame me for something too, Jesus!” “Don’t worry,” said Jesus, “it’s the same for you and me. When the two of us leave the house or come back, no one comes to meet us. But when a guest comes, everyone runs to greet him!” Joseph and Mary were ashamed. “From now on it will be different,” said Jesus. James wept with happiness, because he knew how much Jesus loved him.'],
+      '23/04a': ['The King and the Beggar', 'Jesus told Tullia a story: “A king asked a girl to marry him. Then he went away, and he came back dressed as a beggar, wearing her ring. But she would not even look at the beggar. Then the king threw off his rags: ‘I was here all the time!’ Tullia, I am that king. I gave you sight, a husband and life, and you think only of the world.” Then he went outside with James.'],
+      '23/05': ['Tullia Cries', 'Tullia wept bitterly: “Why must I suffer so much?” Mary hugged her: “Tullia, the Lord tests most those whom he loves. Remember Nineveh — when the people repented, God had mercy on them! Love him again with all your heart.” Tullia thought for a long time and understood how wrong she had been. “How can I make my heart clean now?” “With love,” said Mary.'],
+      '23/05a': ['A New Heart', 'Late in the evening Jesus came back and asked Mary for bread, butter and honey. “But I see another food too,” he said. “It is Tullia’s heart!” Tullia knelt and wept. Jesus went up to her: “I’m tired. You used to carry me, and you have such gentle hands. Take me in your arms.” As she hugged him, he said: “The old Tullia has gone, and a new one has come, dear to me. I love you again!”'],
+      '23/06': ['Tears of Joy', 'Tullia kept crying, so Jesus told her: “I don’t like useless tears. I put only three kinds of tears in the human eye: tears of joy, tears of compassion and tears of pain. But tears of fear or anger do not cleanse the heart. Wipe your eyes! I have forgiven you everything, because you love me again.” Tullia wiped away her tears and smiled, and the whole house was full of joy again.'],
+    },
+    k: [
+      ['For whom is Jesus’s coming?', ['For all the worlds', 'Only for the Romans', 'Only for fishermen']],
+      ['What will the Lord do after the cross?', ['Rise again', 'Go to Rome', 'Fall asleep']],
+      ['What did the king in the story dress up as?', ['A beggar', 'A fisherman', 'A soldier']],
+      ['Which three kinds of tears does Jesus like?', ['Joy, compassion and pain', 'Anger, fear and spite', 'None']],
+      ['Who comforted Tullia?', ['Mary', 'A lion', 'Cornelius']],
+    ],
+  },
+  24: {
+    s: {
+      '24/01': ['Do Not Be Afraid', 'After supper Jesus blessed everyone and said: “Go to bed. Tonight a storm will strike the house, but do not be afraid — not a hair of anyone’s head will be harmed. The Lord of the storm is among you!” The sailors were worried about Cyrenius’s ship. But Jonathan calmed them: “The Lord will protect it, and my men know how to look after ships too.”'],
+      '24/02': ['Eudokia Is Afraid', 'Eudokia was very frightened. “Mary, let’s put the child between us, then we’ll be safe!” Jesus laughed: “Eudokia, sometimes you are clever, and sometimes sillier than the night! Can I protect you only when I’m in your arms? My arm is longer than you think. Even if you were at the end of all the worlds, I would protect you as if you were here!” Eudokia calmed down and lay down peacefully.'],
+      '24/03': ['Thunder', 'Two hours later a mighty wind began to blow, and the whole house shook. Thousands of lightning bolts flashed and thunder roared. Wild beasts howled on the hill, and tigers put their paws on the closed windows! Everyone woke up and ran to the room where Joseph, Cyrenius and Jonathan were. Joseph lit a lamp and comforted them as best he could.'],
+      '24/03a': ['Joseph Gets Angry', 'Joseph shouted at the storm: “Be silent, in the name of the Lord who lives here!” But the wind blew even harder, as if mocking him. Joseph became so angry that he cursed the storm. Then little Jesus woke up and said to James: “Go and tell Joseph to take back his curse. He has cursed something he does not understand. Tomorrow he will see why this storm came.”'],
+      '24/04': ['The Storm Stops', 'James gave Joseph the message. Joseph was sorry and took back his curse. And at that very moment the storm stopped! The beasts disappeared into the night, the clouds parted and the stars came out. Everyone went peacefully back to bed and slept until morning.'],
+      '24/05': ['Why a Storm?', 'In the morning Joseph walked around the house and found human bones everywhere, bloodstains, and bloody daggers and spears. At once he understood everything! These had been robbers from Tyre who had come to attack Cyrenius. The storm had driven the wild beasts down from the hill, and they had torn apart the robbers, who were helpless with fear. Joseph and his sons gathered a big pile of bones and another pile of bloody weapons, and Cyrenius’s men brought wood and burned it all.'],
+      '24/06': ['Around the Fire', 'Jesus ran around the fire three times. Then he took a half-burnt dagger from the ashes and gave it to Cyrenius: “Now your enemies are defeated, and their strength has been turned to ashes. This dagger is a sign that you must never take revenge on those who are still against you. Just as this dagger can no longer harm anyone, so let all anger vanish from your heart.”'],
+    },
+    k: [
+      ['Who is the Lord of the storm?', ['Jesus', 'Jonathan', 'The sailors']],
+      ['Where would Jesus protect Eudokia?', ['Even at the end of all the worlds', 'Only in the house', 'Only in his arms']],
+      ['Why did the storm stop?', ['Joseph took back his curse', 'Jesus fell asleep', 'Morning came']],
+      ['What did the storm drive away?', ['Robbers', 'Sheep', 'Ships']],
+      ['What did Jesus give Cyrenius?', ['A burnt dagger', 'A golden crown', 'A new ship']],
+    ],
+  },
+  25: {
+    s: {
+      '25/01': ['A Fish Lunch', 'For lunch they grilled three enormous fish, each weighing fifty kilos. “Will that be enough for a hundred people?” Joseph worried. “It’s enough for two hundred!” said Jesus. “Come on, I’m very hungry, and fish from the Mediterranean are the best!” He ran ahead with James, and when Joseph arrived, Jesus was already sitting at the table with a big piece of fish in his hand, laughing.'],
+      '25/02': ['A Forgotten Prayer', 'Joseph prayed and asked: “Did you pray before eating?” “We forgot!” admitted James. Joseph frowned: “Whoever doesn’t pray shouldn’t eat until evening!” Jesus asked him: “And to whom should I pray, Joseph? And to whom do you pray?” Joseph did not understand. Then Jesus said to James: “Let’s go outside! You’ll see that you can find something to eat even without praying.” And they went.'],
+      '25/02a': ['You’re Too Strict, Joseph', 'Mary said to Joseph: “You are too strict with the child! He is only two years old!” Cyrenius added: “You ask God to bless the food, and then you drive God away from the table because he didn’t pray like you? Today I won’t eat until the child comes back!” Those words struck Joseph to the heart. He got up and went out to call Jesus and James. But they were nowhere to be found.'],
+      '25/03': ['Where Is Jesus?', 'Joseph’s sons searched for Jesus everywhere, but they could not find him. Joseph went far from the house and wept bitterly. Then he heard a voice: “Joseph, don’t cry! I am closer to you than you think. Go on and climb that little hill.” It was very hot, but Joseph ran at once. At the top of the hill there was fog — in the middle of spring!'],
+      '25/04': ['A Table on the Hill', 'James and Jesus came out of the fog. At the top, on a cedar beam, there was a roast lamb, a jug of wine and bread made of the finest wheat. “Who brought you this?” asked Joseph. Jesus pointed to the sun: “The sun too eats from my table, and it is never hungry. Come, eat with me — this time without a prayer. For true prayer is love for me.” To Joseph the food tasted heavenly.'],
+      '25/05': ['A Heavy Beam', '“Carry my table home,” said Jesus. Joseph put the beam on his shoulder, but after a thousand steps he wanted to rest. “As a carpenter you have carried heavier things,” said Jesus. “Carry my light burden, and one day it will become a fiery chariot that takes you to heaven.” Joseph kissed the beam and carried it home easily. Cyrenius was surprised: “Why are you carrying that wood like a cross?” And Jesus said: “This sign will one day become the sign of the highest honour!”'],
+      '25/05a': ['Fish with Lemon', 'Everyone was waiting for them, hungry, and the fish had gone cold. Joseph wanted them grilled again. “No need,” said Jesus. “Bring lemons and good oil!” Cyrenius was the first to taste the fish with lemon and oil — and he could not praise it enough! Joseph said: “If Moses had tasted this, he would have allowed it too!” Jesus laughed: “Now this is the rule: the Lord is the best cook!”'],
+      '25/06': ['Jonathan’s Tears', 'Jesus said: “I give this cedar cross to Jonathan. He loved me even before he knew who I was.” Jonathan fell to his knees and wept with love. “I am a great sinner!” he said. Jesus hugged him: “Can a sinner have such holy love? Love makes a person new. A stone falls to the ground, but the stars stay in the sky because heavenly love holds them. Where will your love draw you?”'],
+    },
+    k: [
+      ['How heavy was each fish?', ['Fifty kilos', 'One kilo', 'As light as a feather']],
+      ['Who defended Jesus before Joseph?', ['Mary and Cyrenius', 'The lions', 'No one']],
+      ['Where did they find Jesus?', ['On a hill', 'In the sea', 'In Rome']],
+      ['What is true prayer?', ['Love', 'Shouting', 'Being silent at the table']],
+      ['What did they put on the cold fish?', ['Lemon and oil', 'Honey and milk', 'Sugar']],
+    ],
+  },
+  26: {
+    s: {
+      '26/00a': ['A Bowl for the Gnats', 'It was a warm evening, so everyone went outside for some fresh air. But swarms of mosquitoes and gnats were buzzing around them. “Bring out a bowl of hot milk,” said Jesus. As soon as they put it outside, thousands of gnats flew towards the milk — and left the people alone! “How simple!” said Cyrenius. “I must try that in Tyre too!”'],
+      '26/01': ['A Comet', '“And now look up at the sky,” Jesus said to Cyrenius. Cyrenius looked up and saw a big star with a long, bright tail. It was a comet — a wandering star! “That’s the first one I’ve seen in my life,” said Cyrenius in amazement. “I have often heard stories about them.”'],
+      '26/02': ['People Are Afraid', 'Maronius was frightened: “This is a bad sign! A comet always brings war and misfortune!” And many people in the town thought so too and whispered in fear. But Cyrenius said: “Those are old stories. And our Lord, little Jesus, is master over the comet too! When he is with us, I fear nothing.” Jesus said: “Hold on to that!”'],
+      '26/03': ['A Comet in a Bowl', 'Jonathan wanted to know what a comet is. Jesus told him: “Light a torch and go up to the bowl of milk.” Jonathan did so — and in the torchlight he saw that the gnats around the bowl looked like a long, glittering tail, and the bowl was the head! Everyone could see that it looked just like the comet in the sky. “It’s only a comparison,” laughed Jesus, “a comet is not a bowl of gnats!”'],
+      '26/04': ['No Need to Be Afraid', 'Jesus explained: “A comet is a world that is only just being born. Just as the gnats come to drink the milk, God feeds the young world with his strength, so that one day it becomes a real world.” Few people understood it, but everyone believed it. No one was afraid of the comet any more; instead they looked at it in wonder.'],
+      '26/05': ['We Marvel', 'Cyrenius asked: “Wouldn’t we love you even more if we came to know all your works better?” Jesus laughed: “Whoever does not yet know me should climb the steps of my works to reach me. But you have me myself in your lap! So what do you need the steps for?” Cyrenius fell silent, and everyone lay there marvelling at the sky full of stars.'],
+      '26/06': ['Good Night', 'Before bed Jesus said: “Joseph, for two days I was master of the house. Now you are again. I will be an ordinary child again, because my body must grow too. Don’t expect any more miracles in front of everyone, but don’t stop believing.” To James he said: “What is between us will remain for ever.” Then he yawned, and James carried him to bed, while the comet shone quietly in the sky.'],
+    },
+    k: [
+      ['What did they use to drive away the gnats?', ['A bowl of hot milk', 'Fire', 'A fan']],
+      ['What does a comet have?', ['A long bright tail', 'Wheels', 'Wings']],
+      ['What was Maronius afraid of?', ['That the comet would bring war', 'Gnats', 'The sea']],
+      ['What is a comet, according to Jesus?', ['A world being born', 'A dragon', 'A torch']],
+      ['What did Jesus say he would be again?', ['An ordinary child', 'A king', 'A fisherman']],
+    ],
+  },
+  27: {
+    s: {
+      '27/01': ['The Empty Pantry', 'Joseph got up early in the morning and told his sons to prepare breakfast for the guests. But the sons came back: “Father, the pantry is empty! There isn’t enough for ten people, and there are over a hundred guests!” Joseph scratched his head and went to look for himself. It was true. He stood worried in the hallway and did not know what to do.'],
+      '27/02': ['Jonathan Arrives', 'Just then Jonathan came by: “Why are you so thoughtful, my friend?” When he heard, he laughed: “Don’t worry! My pantry is full. Let your sons come with me.” An hour later they came back with two hundred kilos of dried fish, three barrels of fresh fish and ten big loaves of bread! Joseph hugged Jonathan and thanked God. Half an hour later breakfast was ready for a hundred guests.'],
+      '27/03': ['Fish First, Then a Shirt', 'In bed, little Jesus smelled the fish. He jumped up and ran to the table without any clothes on! Mary wanted him to put on his little shirt, but he would not. “Give him to me,” Cyrenius asked, and Jesus happily sat on his lap. “Give me that white piece without bones!” he said. When he had eaten his fill, he said: “And now dress me! When I’m hungry, I eat first, and then comes the shirt!” Everyone laughed.'],
+      '27/03a': ['Mummy Scolds Out of Love', '“Would you like another piece?” asked Cyrenius. “I mustn’t, Mummy will scold me when you leave!” whispered Jesus. “Then how can you love her so much?” “She only scolds because she loves me and is afraid something might happen to me,” said Jesus. Mary laughed: “Just wait until we’re alone!” “You don’t mean it,” said Jesus. “When you mean it, you go all red, and now you’re as pale as I am!”'],
+      '27/04': ['Cyrenius’s Gift', 'Cyrenius said: “Joseph, I know your flour chests are empty, you have no food for the animals, and your clothes are old. This time you must accept something!” Joseph said: “First I must ask the Lord.” Little Jesus came running: “Take it, Joseph, so that the house has food!” So Joseph accepted silver and gold, and Cyrenius also bought him a beautiful cedar chest.'],
+      '27/05': ['Do Not Worry', '“For the first time in my life I am rich,” said Joseph anxiously, “now we must watch out for thieves!” Jonathan laughed: “Thieves only go to misers, and you give everyone three times more than they ask for!” Mary said: “Remember the wise men’s gold — it was gone, and no one robbed us.” And Jesus said: “Don’t be afraid, or you will make yourself ill. Buy flour and clothes, and share the rest with the poor.”'],
+      '27/05a': ['Jonathan and the Cedar', 'Mary whispered to Joseph that they had also run out of firewood. “Give me an axe,” said Jonathan, and went up the hill. Soon he came back dragging a whole enormous cedar tree! Thirty of Cyrenius’s servants could not even move it. Together they chopped it up in half an hour. Jonathan whispered: “What is my strength compared with the strength of the One who lives here?” And Jesus told him: “Shh! Without my strength you couldn’t have done it either. But keep quiet about it!”'],
+      '27/06': ['We Help Each Other', 'Joseph’s sons bought flour and everything else they needed in town and prepared a good lunch. Jonathan helped Joseph with fish and firewood, and Joseph shared everything he had with him. “One hand washes the other,” Joseph used to say. And so everyone in the house was full and happy, and little Jesus played contentedly with the children.'],
+    },
+    k: [
+      ['What did Jonathan bring?', ['Fish and bread', 'Stones', 'Sand']],
+      ['What did Jesus want first — fish or a shirt?', ['Fish', 'A shirt', 'Nothing']],
+      ['Why does Mary sometimes scold?', ['Because she loves Jesus', 'Because she is mean', 'Because she is tired']],
+      ['What did Jesus tell Joseph to do with the money?', ['Buy food and share the rest', 'Bury it', 'Throw it into the sea']],
+      ['What did Jonathan drag down from the hill?', ['A whole cedar tree', 'A lion', 'A ship']],
+    ],
+  },
+  28: {
+    s: {
+      '28/01': ['Important Guests', 'Cyrenius wanted to stay with Joseph in secret. But when his servants bought an expensive money chest in town, everyone found out he was there! Soon a large delegation from the town arrived in festive clothes. Joseph said: “There you are, that is the first effect of gold!” And Jesus laughed: “Gold is most ashamed when you share it with the poor. So you need not be afraid.”'],
+      '28/02': ['The Best for the Guests', 'There were so many guests that the family had to sit at a small table in another room. The guests got the best dishes, but only milk, onions and bony dried fish came to their table. “This fish is like straw!” said Jesus. Joseph went into the kitchen — and there his sons were feasting on the best tuna! Joseph got angry and told them they must never sit at his table again.'],
+      '28/02a': ['The Brothers Ask Forgiveness', 'Little Jesus began to cry: “Joseph, is it fair to punish the weak so harshly for a small mistake? If I were so strict, what would become of you all?” Joseph called his sons and forgave them. The four brothers knelt before Jesus: “Will you forgive us?” Jesus opened his arms wide: “I forgave you before the world was created! Come and let me kiss you. And now quickly, bring some better fish, I’m still hungry!”'],
+      '28/03': ['Wicked Tongues', 'Some guests from the town whispered: “This old Jew must be a sorcerer. They say his house was seen burning in flames, and yet it didn’t burn down!” Cyrenius laughed: “This house is under God’s protection. Whoever raises a hand against it will find out whom he is dealing with!” But the envious guests agreed to come back in the evening with soldiers and set the house on fire.'],
+      '28/04': ['Fire', 'The guests suddenly left for town, “on important business”. “Let them go,” said Jesus. “They wanted to set our house on fire, but they will have trouble at their own houses.” And soon half the town was in flames! “I didn’t do it,” said Jesus, “revenge is foreign to me. Their own servants set the fires — the servants they had treated cruelly and stingily. Whoever digs a pit for another falls into it himself.”'],
+      '28/05': ['Help for Everyone', 'Soon those very same distinguished gentlemen came to Joseph’s house — poor now, with nothing left. “Help us, we will be your servants!” they begged. Joseph said: “I know no servants, only brothers. I will help you. But never again try to do anyone harm!” Cyrenius sent a thousand little bags of gold and silver, and Joseph and his sons shared them out until late into the night.'],
+      '28/06': ['Supper at Jonathan’s', 'Joseph was afraid to leave the house full of strangers and the chest of gold. James told him: “Father, even if we lost everything, we would still have the Lord. And with him we have more than the whole world!” Joseph calmed down, and the whole family went to Jonathan’s. Everyone ran to meet them like children running to their father, and Jonathan welcomed them with grilled fish. They were tired, but happy.'],
+    },
+    k: [
+      ['How did people find out that Cyrenius was there?', ['His servants bought a chest', 'They saw the lions', 'He sang']],
+      ['What did Jesus say the dried fish was like?', ['Like straw', 'Like honey', 'Like gold']],
+      ['When did Jesus forgive the brothers?', ['Before the world was created', 'Never', 'The next year']],
+      ['Who set the rich men’s houses on fire?', ['Their own servants', 'Jesus', 'Joseph']],
+      ['Whom did Joseph and Cyrenius help?', ['Everyone', 'Only their friends', 'No one']],
+    ],
+  },
+};
