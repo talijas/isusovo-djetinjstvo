@@ -489,8 +489,8 @@ function vrstaUredaja() {
   return 'racunalo';
 }
 
-// videi s uputama (zasad samo na hrvatskom)
-const VIDEO_UPUTE = { ios: 'upute-iphone.mp4', android: 'upute-android.mp4' };
+// videi s uputama: video/upute-iphone.mp4 (hrvatski), upute-iphone-en.mp4, upute-iphone-de.mp4 …
+const VIDEO_UPUTE = { ios: 'upute-iphone', android: 'upute-android' };
 
 function prikaziUpute() {
   const U = UI.upute;
@@ -508,7 +508,7 @@ function prikaziUpute() {
       <details class="ploca uputa"${v === moj ? ' open' : ''}>
         <summary>${U[v].naslov}${v === moj ? ` <span class="oznaka">${U.tvoj}</span>` : ''}</summary>
         ${koraci(U[v].koraci)}
-        ${VIDEO_UPUTE[v] && jezik() === 'hr' ? `<video class="uputa-video" src="video/${VIDEO_UPUTE[v]}" controls playsinline muted preload="metadata"></video>` : ''}
+        ${VIDEO_UPUTE[v] ? `<video class="uputa-video" src="video/${VIDEO_UPUTE[v]}${jezik() === 'hr' ? '' : '-' + jezik()}.mp4" controls playsinline muted preload="metadata"></video>` : ''}
       </details>`).join('');
 
   okvir('postavke', `
