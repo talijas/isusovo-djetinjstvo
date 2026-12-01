@@ -128,10 +128,14 @@ function prikaziDobrodoslicu() {
         </div>
         <div class="dob-gumbi">
           <a href="#/" class="gumb-glavni" id="zapocni">${UI.zapocni} ${PLAY}</a>
-          <a href="#/postavke" class="gumb-sporedni">${ik(IK.postavke, 18)} ${UI.postavke}</a>
+          <div class="dob-sporedni">
+            <a href="#/postavke" class="gumb-sporedni">${ik(IK.postavke, 18)} ${UI.postavke}</a>
+            ${segment(UI.jezik, JEZICI.map(j => [j.kod, j.kod.toUpperCase(), `lang="${j.kod}" title="${j.ime}"`]), jezik()).replace('class="segment', 'id="dobJezik" class="segment')}
+          </div>
         </div>
       </div>
     </div>`;
+  $('#dobJezik').onclick = e => { const b = e.target.closest('[data-v]'); if (b) { ls.set('jezik', b.dataset.v); glas.nadji(); usmjeri(); } };
   $('#zapocni').onclick = e => {
     e.preventDefault();
     dobrodoslicaVidjena = true;
@@ -490,7 +494,7 @@ function vrstaUredaja() {
 }
 
 // videi s uputama: video/upute-iphone.mp4 (hrvatski), upute-iphone-en.mp4, upute-iphone-de.mp4 …
-const VIDEO_UPUTE = { ios: 'upute-iphone', android: 'upute-android' };
+const VIDEO_UPUTE = { ios: 'upute-iphone', android: 'upute-android', samsung: 'upute-samsung' };
 
 function prikaziUpute() {
   const U = UI.upute;
