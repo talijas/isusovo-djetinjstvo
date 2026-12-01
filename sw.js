@@ -5,7 +5,7 @@
 //   „Spremi za čitanje bez interneta“ (tada ih sprema sama stranica u isto spremište)
 // Kod promjene popisa datoteka povećaj VERZIJA.
 
-const VERZIJA = 'v3';
+const VERZIJA = 'v4';
 const KOD = `isusovo-kod-${VERZIJA}`;
 const SLIKE = 'isusovo-slike-v1';
 
@@ -46,6 +46,8 @@ self.addEventListener('fetch', e => {
   if (r.method !== 'GET') return;
   const url = new URL(r.url);
   if (url.origin !== location.origin) return;
+  // videi s uputama: uvijek s interneta (preglednik ih učitava u dijelovima, a dijelovi se ne mogu spremiti)
+  if (url.pathname.includes('/video/')) return;
 
   // slike: prvo iz spremišta
   if (/\.(webp|png|jpg|jpeg|svg)$/i.test(url.pathname) && url.pathname.includes('/slike/')) {

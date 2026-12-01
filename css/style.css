@@ -288,6 +288,7 @@ dialog::backdrop { background: #1d171280; }
 .uputa .oznaka { font-size: .72rem; font-weight: 800; background: var(--zlato); color: #3b2f25; padding: 3px 8px; border-radius: 99px; }
 .koraci { margin: 0 0 16px; padding-left: 1.4em; display: flex; flex-direction: column; gap: 10px; line-height: 1.5; font-size: .95rem; }
 ol.koraci li::marker { font-weight: 900; color: var(--naglasak); }
+.uputa-video { display: block; width: 100%; max-width: 300px; margin: 0 auto 18px; border-radius: 18px; background: var(--traka); }
 .znak-ui { display: inline-flex; vertical-align: -3px; color: var(--plava); }
 @media (max-width: 420px) {
   .red-postavke.stup-mob { flex-direction: column; align-items: stretch; }
