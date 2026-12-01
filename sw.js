@@ -5,7 +5,7 @@
 //   „Spremi za čitanje bez interneta“ (tada ih sprema sama stranica u isto spremište)
 // Kod promjene popisa datoteka povećaj VERZIJA.
 
-const VERZIJA = 'v2';
+const VERZIJA = 'v3';
 const KOD = `isusovo-kod-${VERZIJA}`;
 const SLIKE = 'isusovo-slike-v1';
 

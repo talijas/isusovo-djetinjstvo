@@ -21,8 +21,13 @@ Sve 33 priče imaju tekst, scene i kviz. Priča 3 ima i animirane SVG crteže.
 
 Aplikacija je PWA: otvori se u pregledniku i doda na početni zaslon.
 
-- **iPhone/iPad:** Safari → Dijeli → „Dodaj na početni zaslon“.
-- **Android:** Chrome → ⋮ → „Instaliraj aplikaciju“.
+- **iPhone/iPad:** Safari → Dijeli → „Dodaj na početni zaslon“ → „Dodaj“.
+- **Android:** Chrome → ⋮ → „Instaliraj aplikaciju“ → „Instaliraj“.
+- **Samsung:** Samsung Internet → ≡ → „Dodaj stranicu u“ → „Početni zaslon“.
+- **Računalo:** Chrome ili Edge → ikona za instalaciju u adresnoj traci → „Instaliraj“.
+
+Upute korak po korak (HR/EN/DE) su i u samoj aplikaciji: **Postavke → Upute korak po korak**
+(adresa `#/upute`). Uređaj se prepoznaje sam pa su njegove upute prve i otvorene.
 
 `sw.js` sprema kod i prijevode pri prvom otvaranju; slike se spremaju dok se gledaju ili sve odjednom
 (oko 90 MB) gumbom **Postavke → Spremi za čitanje bez interneta**. Kad se promijeni popis datoteka

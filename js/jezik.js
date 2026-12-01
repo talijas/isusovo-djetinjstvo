@@ -125,4 +125,54 @@ export const UI_HR = {
   instaliraj: 'Instaliraj aplikaciju',
   instalirano: '✓ Aplikacija je instalirana.',
   oAplikaciji: 'Za roditelje i učitelje',
+
+  // Upute za instalaciju (stranica #/upute)
+  uputeGumb: 'Upute korak po korak',
+  upute: {
+    naslov: 'Kako instalirati aplikaciju',
+    uvod: 'Aplikacija se ne preuzima iz trgovine. Otvori je u pregledniku i dodaj na početni zaslon. Tada ima svoju ikonu, otvara se preko cijelog zaslona i radi bez interneta.',
+    adresa: 'Adresa aplikacije',
+    kopiraj: 'Kopiraj adresu',
+    kopirano: '✓ Kopirano',
+    tvoj: 'tvoj uređaj',
+    vecInstalirano: '✓ Aplikacija je već instalirana na ovom uređaju. Preostaje samo korak „Čitanje bez interneta“.',
+    ios: { naslov: 'iPhone i iPad (Safari)', koraci: [
+      'Otvori adresu aplikacije u <b>Safariju</b>.',
+      'Dodirni gumb <b>Dijeli</b> {dijeli} – na iPhoneu je na donjoj traci, na iPadu gore desno.',
+      'Pomakni popis prema dolje i dodirni <b>„Dodaj na početni zaslon“</b>.',
+      'Gore desno dodirni <b>„Dodaj“</b>.',
+      'Na početnom zaslonu pojavit će se ikona sa zlatnom zvijezdom. Aplikaciju od sada otvaraj preko nje.',
+    ] },
+    android: { naslov: 'Android (Chrome)', koraci: [
+      'Otvori adresu aplikacije u <b>Chromeu</b>.',
+      'Dodirni <b>⋮</b> gore desno.',
+      'Dodirni <b>„Instaliraj aplikaciju“</b> (negdje piše <b>„Dodaj na početni zaslon“</b>).',
+      'Potvrdi s <b>„Instaliraj“</b>.',
+      'Ikona se pojavi na početnom zaslonu i među aplikacijama.',
+    ] },
+    samsung: { naslov: 'Samsung (Samsung Internet)', koraci: [
+      'Otvori adresu aplikacije u pregledniku <b>Samsung Internet</b>.',
+      'Dodirni izbornik <b>≡</b> dolje desno.',
+      'Dodirni <b>„Dodaj stranicu u“</b>, pa <b>„Početni zaslon“</b>. Ako u adresnoj traci vidiš ikonu za instalaciju, možeš dodirnuti i nju.',
+      'Potvrdi s <b>„Dodaj“</b>.',
+      'Ikona se pojavi na početnom zaslonu.',
+    ] },
+    racunalo: { naslov: 'Računalo (Chrome ili Edge)', koraci: [
+      'Otvori adresu aplikacije u <b>Chromeu</b> ili <b>Edgeu</b>.',
+      'Desno u adresnoj traci klikni ikonu za instalaciju {racunalo}. Ako je nema, otvori izbornik <b>⋮</b> (u Edgeu <b>…</b>) i odaberi <b>„Instaliraj“</b> ili <b>„Aplikacije → Instaliraj ovu stranicu kao aplikaciju“</b>.',
+      'Klikni <b>„Instaliraj“</b>.',
+      'Na Macu u Safariju: izbornik <b>Datoteka → Dodaj u Dock</b>.',
+    ] },
+    offline: { naslov: 'Zadnji korak: čitanje bez interneta', koraci: [
+      'Otvori aplikaciju preko nove ikone dok imaš internet (najbolje Wi-Fi).',
+      'Idi u <b>Postavke</b> i dodirni <b>„Spremi za čitanje bez interneta“</b>.',
+      'Pričekaj da piše <b>✓ Sve je spremljeno</b> (oko 90 MB). Od tada sve priče i slike rade i bez signala.',
+    ] },
+    problemi: { naslov: 'Ako nešto ne ide', koraci: [
+      'Na iPhoneu i iPadu instalacija najpouzdanije radi u <b>Safariju</b>.',
+      'U privatnom (anonimnom) načinu preglednika aplikacija se ne može instalirati ni spremiti za čitanje bez interneta.',
+      'Ako ne vidiš opciju za instalaciju, osvježi stranicu ili ažuriraj preglednik.',
+      'Nova verzija aplikacije stiže sama: kad imaš internet, zatvori aplikaciju i ponovno je otvori.',
+    ] },
+  },
 };

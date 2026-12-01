@@ -99,6 +99,55 @@ export const UI = {
   instaliraj: 'App installieren',
   instalirano: '✓ Die App ist installiert.',
   oAplikaciji: 'Für Eltern und Lehrer',
+
+  uputeGumb: 'Schritt-für-Schritt-Anleitung',
+  upute: {
+    naslov: 'So installierst du die App',
+    uvod: 'Die App wird nicht aus einem Store geladen. Öffne sie im Browser und füge sie zum Startbildschirm hinzu. Dann hat sie ein eigenes Symbol, öffnet sich im Vollbild und funktioniert ohne Internet.',
+    adresa: 'Adresse der App',
+    kopiraj: 'Adresse kopieren',
+    kopirano: '✓ Kopiert',
+    tvoj: 'dein Gerät',
+    vecInstalirano: '✓ Die App ist auf diesem Gerät bereits installiert. Es fehlt nur noch der Schritt „Lesen ohne Internet“.',
+    ios: { naslov: 'iPhone und iPad (Safari)', koraci: [
+      'Öffne die Adresse der App in <b>Safari</b>.',
+      'Tippe auf <b>Teilen</b> {dijeli} – beim iPhone unten in der Leiste, beim iPad oben rechts.',
+      'Scrolle in der Liste nach unten und tippe auf <b>„Zum Home-Bildschirm“</b>.',
+      'Tippe oben rechts auf <b>„Hinzufügen“</b>.',
+      'Auf dem Startbildschirm erscheint ein Symbol mit einem goldenen Stern. Öffne die App ab jetzt darüber.',
+    ] },
+    android: { naslov: 'Android (Chrome)', koraci: [
+      'Öffne die Adresse der App in <b>Chrome</b>.',
+      'Tippe oben rechts auf <b>⋮</b>.',
+      'Tippe auf <b>„App installieren“</b> (manchmal <b>„Zum Startbildschirm hinzufügen“</b>).',
+      'Bestätige mit <b>„Installieren“</b>.',
+      'Das Symbol erscheint auf dem Startbildschirm und bei den Apps.',
+    ] },
+    samsung: { naslov: 'Samsung (Samsung Internet)', koraci: [
+      'Öffne die Adresse der App in <b>Samsung Internet</b>.',
+      'Tippe unten rechts auf das Menü <b>≡</b>.',
+      'Tippe auf <b>„Seite hinzufügen zu“</b>, dann <b>„Startbildschirm“</b>. Wenn du in der Adressleiste ein Installationssymbol siehst, kannst du auch darauf tippen.',
+      'Bestätige mit <b>„Hinzufügen“</b>.',
+      'Das Symbol erscheint auf dem Startbildschirm.',
+    ] },
+    racunalo: { naslov: 'Computer (Chrome oder Edge)', koraci: [
+      'Öffne die Adresse der App in <b>Chrome</b> oder <b>Edge</b>.',
+      'Klicke rechts in der Adressleiste auf das Installationssymbol {racunalo}. Fehlt es, öffne das Menü <b>⋮</b> (in Edge <b>…</b>) und wähle <b>„Installieren“</b> oder <b>„Apps → Diese Website als App installieren“</b>.',
+      'Klicke auf <b>„Installieren“</b>.',
+      'Auf dem Mac in Safari: Menü <b>Ablage → Zum Dock hinzufügen</b>.',
+    ] },
+    offline: { naslov: 'Letzter Schritt: Lesen ohne Internet', koraci: [
+      'Öffne die App über das neue Symbol, solange du Internet hast (am besten WLAN).',
+      'Geh zu <b>Einstellungen</b> und tippe auf <b>„Für Offline-Lesen speichern“</b>.',
+      'Warte, bis <b>✓ Alles ist gespeichert</b> erscheint (etwa 90 MB). Danach funktionieren alle Geschichten und Bilder ohne Empfang.',
+    ] },
+    problemi: { naslov: 'Wenn etwas nicht klappt', koraci: [
+      'Auf iPhone und iPad klappt die Installation am zuverlässigsten in <b>Safari</b>.',
+      'Im privaten (Inkognito-)Modus kann die App weder installiert noch zum Lesen ohne Internet gespeichert werden.',
+      'Siehst du keine Installationsoption, lade die Seite neu oder aktualisiere den Browser.',
+      'Neue Versionen kommen von selbst: Schließe die App bei Internetverbindung und öffne sie erneut.',
+    ] },
+  },
 };
 
 export const DIJELOVI = { 1: 'Vor der Geburt', 2: 'Betlehem', 3: 'Flucht nach Ägypten', 4: 'Leben in Ostrazine', 5: 'Lehren und Spiele', 6: 'Rückkehr nach Nazaret' };

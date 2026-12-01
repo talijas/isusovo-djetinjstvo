@@ -103,6 +103,7 @@ async function usmjeri() {
   if (m) { dobrodoslicaVidjena = true; return prikaziPricu(+m[1], m[2] ? +m[2] - 1 : 0); }
   if (h === '#/postavke') { dobrodoslicaVidjena = true; return prikaziPostavke(); }
   if (h === '#/karta') { dobrodoslicaVidjena = true; return prikaziKartuStariji(); }
+  if (h === '#/upute') { dobrodoslicaVidjena = true; return prikaziUpute(); }
   if (h === '#/dobrodoslica') return prikaziDobrodoslicu();
   if (!dobrodoslicaVidjena) return prikaziDobrodoslicu();
   prikaziPocetnu();
@@ -454,6 +455,7 @@ function prikaziPostavke() {
           ${instalacija ? `<button type="button" class="gumb-glavni malo" id="instaliraj">${UI.instaliraj}</button>` : ''}
           <p>${UI.dodajIphone}<br>${UI.dodajAndroid}</p>
           <p class="opis">${UI.dodajOpis}</p>`}
+        <a href="#/upute" class="gumb-sporedni malo">${UI.uputeGumb} ${ik(IK.dalje, 18)}</a>
       </section>
 
       <button type="button" class="gumb-tekst" id="zaOdrasle">ℹ️ ${UI.oAplikaciji}</button>
@@ -476,6 +478,70 @@ function prikaziPostavke() {
   if (ins) ins.onclick = async () => { instalacija.prompt(); await instalacija.userChoice; instalacija = null; prikaziPostavke(); };
   provjeriOffline();
   $('#offGumb').onclick = spremiOffline;
+}
+
+// ---------- Upute za instalaciju ----------
+function vrstaUredaja() {
+  const ua = navigator.userAgent;
+  if (/iPad|iPhone|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) return 'ios';
+  if (/SamsungBrowser/.test(ua)) return 'samsung';
+  if (/Android/.test(ua)) return 'android';
+  return 'racunalo';
+}
+
+function prikaziUpute() {
+  const U = UI.upute;
+  document.title = `${U.naslov} – ${UI.naslov}`;
+  const instalirana = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  const moj = vrstaUredaja();
+  const adresa = new URL('./', location.href).href.replace(/#.*$/, '');
+  const znak = {
+    dijeli: `<span class="znak-ui" aria-hidden="true">${ik('<path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/>', 16)}</span>`,
+    racunalo: `<span class="znak-ui" aria-hidden="true">${ik('<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 7v6M9 10l3 3 3-3M8 20h8"/>', 16)}</span>`,
+  };
+  const koraci = k => `<ol class="koraci">${k.map(t => `<li>${t.replace(/\{(\w+)\}/g, (_, n) => znak[n] ?? '')}</li>`).join('')}</ol>`;
+  const redoslijed = [moj, ...['ios', 'android', 'samsung', 'racunalo'].filter(v => v !== moj)];
+  const instalacije = instalirana ? '' : redoslijed.map(v => `
+      <details class="ploca uputa"${v === moj ? ' open' : ''}>
+        <summary>${U[v].naslov}${v === moj ? ` <span class="oznaka">${U.tvoj}</span>` : ''}</summary>
+        ${koraci(U[v].koraci)}
+      </details>`).join('');
+
+  okvir('postavke', `
+    <header class="glava">
+      <a href="#/postavke" class="natrag-poveznica">${ik(IK.natrag, 18)} ${UI.postavke}</a>
+      <h1>${U.naslov}</h1>
+    </header>
+    <div class="postavke upute">
+      <p class="uvod">${U.uvod}</p>
+      ${instalirana ? `<p class="ploca blaga">${U.vecInstalirano}</p>` : `
+      <section class="ploca blaga adresa">
+        <span class="red-ime">${U.adresa}</span>
+        <code>${esc(adresa)}</code>
+        <div class="gumbi-red">
+          ${instalacija ? `<button type="button" class="gumb-glavni malo" id="instaliraj">${UI.instaliraj}</button>` : ''}
+          <button type="button" class="gumb-sporedni malo" id="kopiraj">${U.kopiraj}</button>
+        </div>
+      </section>`}
+      ${instalacije}
+      <details class="ploca uputa" open>
+        <summary>${U.offline.naslov}</summary>
+        ${koraci(U.offline.koraci)}
+      </details>
+      <details class="ploca uputa">
+        <summary>${U.problemi.naslov}</summary>
+        <ul class="koraci">${U.problemi.koraci.map(t => `<li>${t}</li>`).join('')}</ul>
+      </details>
+    </div>`);
+  window.scrollTo(0, 0);
+
+  const kop = $('#kopiraj');
+  if (kop) kop.onclick = async () => {
+    try { await navigator.clipboard.writeText(adresa); kop.textContent = U.kopirano; }
+    catch { getSelection().selectAllChildren(app.querySelector('.adresa code')); }
+  };
+  const ins = $('#instaliraj');
+  if (ins) ins.onclick = async () => { instalacija.prompt(); await instalacija.userChoice; instalacija = null; prikaziUpute(); };
 }
 
 // ---------- Čitanje bez interneta ----------
@@ -717,6 +783,7 @@ window.addEventListener('beforeinstallprompt', e => {
   e.preventDefault();
   instalacija = e;
   if (location.hash === '#/postavke') prikaziPostavke();
+  if (location.hash === '#/upute') prikaziUpute();
 });
 window.addEventListener('appinstalled', () => { instalacija = null; });
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {

@@ -99,6 +99,55 @@ export const UI = {
   instaliraj: 'Install app',
   instalirano: '✓ The app is installed.',
   oAplikaciji: 'For parents and teachers',
+
+  uputeGumb: 'Step-by-step instructions',
+  upute: {
+    naslov: 'How to install the app',
+    uvod: 'The app is not downloaded from a store. Open it in your browser and add it to your home screen. It then has its own icon, opens full screen and works without the internet.',
+    adresa: 'App address',
+    kopiraj: 'Copy address',
+    kopirano: '✓ Copied',
+    tvoj: 'your device',
+    vecInstalirano: '✓ The app is already installed on this device. Only the step “Reading without the internet” is left.',
+    ios: { naslov: 'iPhone and iPad (Safari)', koraci: [
+      'Open the app address in <b>Safari</b>.',
+      'Tap the <b>Share</b> button {dijeli} – on iPhone it is in the bottom bar, on iPad at the top right.',
+      'Scroll down the list and tap <b>“Add to Home Screen”</b>.',
+      'Tap <b>“Add”</b> at the top right.',
+      'An icon with a golden star appears on your home screen. From now on, open the app with it.',
+    ] },
+    android: { naslov: 'Android (Chrome)', koraci: [
+      'Open the app address in <b>Chrome</b>.',
+      'Tap <b>⋮</b> at the top right.',
+      'Tap <b>“Install app”</b> (on some phones <b>“Add to Home screen”</b>).',
+      'Confirm with <b>“Install”</b>.',
+      'The icon appears on your home screen and among your apps.',
+    ] },
+    samsung: { naslov: 'Samsung (Samsung Internet)', koraci: [
+      'Open the app address in <b>Samsung Internet</b>.',
+      'Tap the <b>≡</b> menu at the bottom right.',
+      'Tap <b>“Add page to”</b>, then <b>“Home screen”</b>. If you see an install icon in the address bar, you can tap that instead.',
+      'Confirm with <b>“Add”</b>.',
+      'The icon appears on your home screen.',
+    ] },
+    racunalo: { naslov: 'Computer (Chrome or Edge)', koraci: [
+      'Open the app address in <b>Chrome</b> or <b>Edge</b>.',
+      'Click the install icon {racunalo} on the right of the address bar. If it is not there, open the <b>⋮</b> menu (in Edge <b>…</b>) and choose <b>“Install”</b> or <b>“Apps → Install this site as an app”</b>.',
+      'Click <b>“Install”</b>.',
+      'On a Mac in Safari: menu <b>File → Add to Dock</b>.',
+    ] },
+    offline: { naslov: 'Last step: reading without the internet', koraci: [
+      'Open the app with the new icon while you are online (Wi-Fi is best).',
+      'Go to <b>Settings</b> and tap <b>“Save for offline reading”</b>.',
+      'Wait until it says <b>✓ Everything is saved</b> (about 90 MB). From then on all stories and pictures work without a signal.',
+    ] },
+    problemi: { naslov: 'If something doesn’t work', koraci: [
+      'On iPhone and iPad, installing works most reliably in <b>Safari</b>.',
+      'In a private (incognito) browser window the app cannot be installed or saved for offline reading.',
+      'If you don’t see the install option, reload the page or update your browser.',
+      'New versions arrive by themselves: when you are online, close the app and open it again.',
+    ] },
+  },
 };
 
 export const DIJELOVI = { 1: 'Before the Birth', 2: 'Bethlehem', 3: 'Flight into Egypt', 4: 'Life in Ostracine', 5: 'Lessons and Games', 6: 'Return to Nazareth' };
